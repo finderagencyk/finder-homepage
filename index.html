@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>finder | 호텔·행사 에이전시 · 프로모터 · 행사 스텝 · 행사 촬영</title>
+<meta name="description" content="호텔 연회·VIP 행사와 브랜드 팝업에 필요한 프로모터, 행사 스텝, MC, 행사 촬영, 행사 공간 섭외를 한 팀으로 제공하는 행사 에이전시 finder입니다. 조건을 남기면 가견적서를 이메일로 보내드립니다.">
+<link rel="canonical" href="https://finderagency.co.kr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="finder">
+<meta property="og:url" content="https://finderagency.co.kr/">
+<meta property="og:title" content="finder | 호텔·행사 에이전시">
+<meta property="og:description" content="호텔 연회·VIP 행사와 브랜드 팝업에 필요한 프로모터, 행사 스텝, MC, 행사 촬영, 행사 공간 섭외를 한 팀으로 제공하는 행사 에이전시 finder입니다. 조건을 남기면 가견적서를 이메일로 보내드립니다.">
+<meta property="og:image" content="https://finderagency.co.kr/promoter.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="naver-site-verification" content="7303aa7168c007e0b4f9d844d0b6c1195023b822">
+<meta name="theme-color" content="#1f35ff">
+<link rel="icon" href="logo.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"finder","alternateName":"파인더","url":"https://finderagency.co.kr/","logo":"https://finderagency.co.kr/logo.png","email":"finder.agency.kr@gmail.com","description":"호텔 연회·VIP 행사와 브랜드 팝업에 필요한 프로모터, 행사 스텝, MC, 행사 촬영, 행사 공간 섭외를 한 팀으로 제공하는 행사 에이전시 finder입니다. 조건을 남기면 가견적서를 이메일로 보내드립니다.","address":{"@type":"PostalAddress","streetAddress":"당산로10길 15","addressLocality":"영등포구","addressRegion":"서울특별시","addressCountry":"KR"}}</script>
+<meta name="claude:search" content="finder는 호텔 행사와 브랜드 팝업에 프로모터, 행사 스텝, 행사 촬영, 행사 공간 섭외를 한 팀으로 제공하는 에이전시의 홈페이지입니다. 밝은 흰색과 finder 파랑을 쓴 디자인으로, 스크롤하면 하늘빛 3D 공간에서 블록이 모여 팝업스토어가 지어지고, 마지막에 유리 결정 속 프로모터가 나타납니다. 그 뒤에 조건과 연락처를 한 번에 적어 메일로 보내면 가견적서를 답장받는 양식이 이어집니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--bg2:#f4f3ef;--ink:#15171d;--sub:#5c616e;--line:#e3e2dc;--blue:#1f35ff;--blue2:#3a4fff;--sky:#eaedff;--sun:#ffd03a;--red:#e0233f;--num:Montserrat,"Noto Sans KR",sans-serif;--sh:0 1px 2px rgba(21,23,29,.04),0 12px 32px rgba(21,23,29,.08)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--blue2);outline-offset:3px;border-radius:8px}
+.nw{white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 28px;border-radius:999px;border:1.5px solid transparent;font-weight:700;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--blue);color:#fff;box-shadow:0 8px 22px rgba(31,53,255,.28)}.btn.p:hover{background:#1427e0}
+.btn.g{border-color:var(--ink);background:#fff}.btn.g:hover{background:var(--ink);color:#fff}
+.btn.s{min-height:44px;padding:0 20px;font-size:14px}
+.lab{display:inline-block;font-size:14px;font-weight:700;color:var(--blue);background:var(--sky);padding:5px 14px;border-radius:999px}
+
+/* 3D 무대 */
+#gl{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0;background:linear-gradient(#f3f5ff 0%,#ffffff 55%,#f4f3ef 100%)}
+#tags{position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.tag{position:absolute;left:0;top:0;display:flex;align-items:center;gap:8px;font:700 13px/1.3 "Noto Sans KR",sans-serif;color:var(--ink);white-space:nowrap;opacity:0;transition:opacity .35s;will-change:transform}
+.tag.on{opacity:1}
+.tag i{width:10px;height:10px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 5px rgba(31,53,255,.18);flex:none}
+.tag b{display:block;width:30px;height:1.5px;background:var(--blue)}
+.tag span{background:#fff;padding:6px 12px;border-radius:999px;box-shadow:var(--sh)}
+.tag.big span{background:var(--blue);color:#fff;padding:7px 14px}
+
+header{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px max(20px,4vw);transition:background .3s,box-shadow .3s}
+header.sc{background:rgba(255,255,255,.94);box-shadow:0 1px 0 var(--line)}
+.logo img{height:26px;width:auto}
+header nav{display:flex;gap:28px;align-items:center}
+header nav a{font-size:15px;font-weight:500;color:var(--ink);text-decoration:none}header nav a:hover{color:var(--blue)}
+
+#hud{position:fixed;left:max(20px,4vw);bottom:24px;z-index:20;display:flex;align-items:center;gap:12px;font-size:13px;font-weight:500;color:var(--sub);background:rgba(255,255,255,.9);padding:8px 16px;border-radius:999px;box-shadow:var(--sh);transition:opacity .4s}
+#hud .bar{width:90px;height:4px;border-radius:4px;background:var(--sky);position:relative;overflow:hidden}
+#hud .bar u{position:absolute;inset:0;background:var(--blue);transform-origin:left;transform:scaleX(0)}
+#hud.off{opacity:0;pointer-events:none}
+
+#loader{position:fixed;inset:0;z-index:40;background:#fff;display:grid;place-items:center;transition:opacity .8s,visibility .8s}
+#loader.done{opacity:0;visibility:hidden}
+#loader div{text-align:center}
+#loader img{height:40px;width:auto;margin:0 auto 18px}
+#loader .n{font:700 14px var(--num);color:var(--sub)}
+
+/* 스토리 장 */
+#story{position:relative;z-index:2}
+.ch{min-height:100vh;min-height:100svh;display:grid;align-items:center;padding:110px max(20px,4vw) 100px;position:relative}
+.ch .pn{max-width:460px;background:rgba(255,255,255,.93);padding:34px;border-radius:28px;box-shadow:var(--sh)}
+.ch .pn.r{justify-self:end}
+.ch h1{font-size:clamp(38px,5.6vw,72px);line-height:1.12;font-weight:800;letter-spacing:-.035em;margin-top:18px}
+.ch h1 em{font-style:normal;color:var(--blue)}
+.ch h2{font-size:clamp(28px,3.2vw,40px);line-height:1.22;font-weight:800;letter-spacing:-.03em;margin:14px 0 14px}
+.ch p{color:var(--sub);font-size:16px}
+.ch0{align-items:end}
+.ch0 .row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.ch0 .sub{font-size:18px;color:var(--sub);margin-top:18px;max-width:520px}
+.ch0 .hint2{font-size:14px;font-weight:500;color:var(--sub)}
+.ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.facts{display:grid;grid-template-columns:repeat(3,auto);gap:10px 26px;margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.facts b{display:block;font:800 26px/1.15 var(--num);color:var(--blue)}
+.facts span{font-size:13px;color:var(--sub)}
+.sv{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.sv li{background:var(--bg2);border-radius:16px;padding:14px 18px}
+.sv li b{font-size:17px;display:flex;align-items:center;gap:10px}
+.sv li b::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--blue);flex:none}
+.sv li p{font-size:14px;color:var(--sub);margin-top:2px;padding-left:18px}
+.ps{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:14px}
+.ps li{display:flex;gap:14px;align-items:center}
+.ps li em{font:800 14px var(--num);color:#fff;background:var(--blue);font-style:normal;flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center}
+.ps li:not(:last-child) em{box-shadow:0 0 0 5px var(--sky)}
+.ps li span{color:var(--sub);font-size:14px}
+.nogl-img{display:none}
+
+/* 일반 섹션 */
+.sec{position:relative;z-index:3;background:var(--bg);padding:clamp(80px,9vw,130px) 0}
+.sec.alt{background:var(--bg2)}
+.w{max-width:1200px;margin:0 auto;padding:0 max(20px,4vw)}
+.hd{margin-bottom:44px;max-width:720px}
+.hd h2{font-size:clamp(30px,3.6vw,46px);line-height:1.2;font-weight:800;letter-spacing:-.035em;margin-top:16px}
+.hd p{color:var(--sub);font-size:17px;max-width:620px;margin-top:14px}
+.fade{background:linear-gradient(rgba(255,255,255,0),#fff);height:30vh;margin-top:-30vh;position:relative;z-index:3;pointer-events:none}
+
+/* 가견적서 */
+.fl{display:block;font-size:14px;font-weight:700;color:var(--ink);margin-bottom:8px}
+.seg{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.seg button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px;font-weight:500;color:var(--sub);transition:all .2s}
+.seg button:hover{border-color:var(--blue);color:var(--blue)}
+.seg button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:700}
+input,select,textarea{width:100%;min-height:52px;padding:10px 16px;border:1.5px solid var(--line);border-radius:14px;background:#fff;font-size:16px}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--sky);outline-offset:0;border-color:var(--blue)}
+.opt{display:inline-flex;align-items:center;gap:10px;margin:14px 18px 0 0;cursor:pointer;min-height:36px}
+.opt input,.agree input{width:20px;height:20px;min-height:0;accent-color:var(--blue);flex:none}
+.hint{font-size:14px;color:var(--sub);margin-top:10px}
+
+/* 포트폴리오 */
+.fil{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.fil button{min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px;font-weight:500;color:var(--sub)}
+.fil button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:700}
+.pf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pf article{border-radius:24px;overflow:hidden;background:#fff;box-shadow:var(--sh);transition:transform .25s}
+.pf article:hover{transform:translateY(-4px)}
+.pf .th{aspect-ratio:16/11;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:18px;background:var(--blue);color:#fff}
+.pf .th::before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;right:-14%;top:-22%;background:rgba(255,255,255,.16)}
+.pf .th::after{content:"";position:absolute;width:38%;aspect-ratio:1;border-radius:50%;right:22%;bottom:-18%;background:rgba(255,255,255,.12)}
+.pf .popup .th{background:var(--sun);color:var(--ink)}
+.pf .shoot .th{background:var(--ink)}
+.pf .th span{position:relative;z-index:1;font-size:14px;font-weight:700;background:rgba(255,255,255,.2);padding:5px 12px;border-radius:999px}
+.pf .popup .th span{background:rgba(255,255,255,.55)}
+.pf .bd{padding:20px 22px 24px}
+.pf .bd h3{font-size:18px}
+.pf .bd p{font-size:14px;color:var(--sub);margin-top:4px}
+.note{font-size:14px;color:var(--sub);margin-top:20px}
+
+/* 회사소개 */
+.ppl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.person{border-radius:24px;padding:32px;background:#fff;box-shadow:var(--sh)}
+.person .role{font-size:14px;font-weight:700;color:var(--blue)}
+.person h3{margin:4px 0 8px;font-size:24px;letter-spacing:-.02em}
+.person p{color:var(--sub);font-size:15px}
+.vals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:48px}
+.vals div{border-top:3px solid var(--blue);padding-top:16px}
+.vals b{display:block;font-size:18px;margin-bottom:6px}
+.vals p{font-size:15px;color:var(--sub)}
+
+/* 문의: 파란 면 */
+#contact{background:var(--blue);color:#fff}
+#contact .lab{background:rgba(255,255,255,.18);color:#fff}
+#contact .hd p{color:rgba(255,255,255,.82)}
+.cg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px;align-items:start}
+.direct{border-radius:24px;padding:30px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25)}
+.direct h3{font-size:19px}
+.direct .row{padding:16px 0;border-top:1px solid rgba(255,255,255,.22)}
+.direct .row:first-of-type{border-top:0}
+.direct .k{font-size:13px;color:rgba(255,255,255,.75)}
+.direct .v{font-size:20px;font-weight:700;font-family:var(--num)}
+.direct .v.m{font-family:inherit;font-size:17px}
+.agree[hidden]{display:none}
+.dt{position:relative}.dt input{display:block;-webkit-appearance:none;appearance:none;min-width:0;text-align:left;padding-right:48px;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%231f35ff' stroke-width='1.8' stroke-linecap='round'%3E%3Crect x='2.5' y='4' width='15' height='13.5' rx='3'/%3E%3Cpath d='M2.5 8.5h15M6.5 2v3.5M13.5 2v3.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}.dt input::-webkit-date-and-time-value{text-align:left}.dt input::-webkit-calendar-picker-indicator{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;opacity:0;cursor:pointer}.dt span{position:absolute;left:17px;top:0;bottom:0;display:none;align-items:center;color:#757575;pointer-events:none}.dt.no input:not(:focus){color:transparent}.dt.no input:not(:focus)+span{display:flex}
+#mailbox{border-radius:18px;background:var(--sky);padding:22px 20px}#mailbox[hidden]{display:none}#mailbox h3{font-size:18px}#mailbox p{font-size:15px;margin-top:6px}
+#nv-help[hidden]{display:none}#nv-help ol{margin:0 0 4px;padding-left:20px;font-size:15px}#nv-help li{margin:4px 0}#nv-msg{font-weight:700}#nv-msg:empty{display:none}#mailbox details{border-top:1px solid #cfd5ff;margin-top:14px;padding-top:12px}#mailbox summary{cursor:pointer;font-size:15px;font-weight:700;min-height:32px}.lk{border:0;background:none;padding:6px 2px;font:700 15px/1.4 inherit;font-family:inherit;color:var(--blue);text-decoration:underline;cursor:pointer}#mailbox .acts{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}#mailbox textarea{min-height:180px;font-size:14px}
+form{display:flex;flex-direction:column;gap:16px;background:#fff;color:var(--ink);border-radius:28px;padding:34px;box-shadow:0 30px 60px rgba(8,16,120,.25)}
+fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:16px;min-width:0}
+.step[hidden],#nav[hidden],#nav [hidden]{display:none}.step legend{outline:0}.step legend small{display:block;font-size:14px;font-weight:700;color:var(--blue)}.prog{display:flex;gap:6px}.prog i{flex:1;height:5px;border-radius:5px;background:var(--line)}.prog i.on{background:var(--blue)}#nav{flex-wrap:nowrap}#send{flex:1}@media(max-width:700px){#inq #crew{grid-template-columns:repeat(2,minmax(0,1fr))}#inq{padding:24px 20px}}#msg:empty{display:none}form{scroll-margin-top:12px}
+legend{font-weight:800;font-size:22px;padding:0;margin-bottom:16px}
+.fd{display:flex;flex-direction:column;gap:6px}.fd[hidden]{display:none}
+.fd label{font-size:14px;font-weight:700}
+.r2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.r3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+textarea{min-height:120px;resize:vertical}
+.req{color:var(--red);font-weight:700}
+.agree{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--sub);cursor:pointer;background:var(--bg2);border-radius:14px;padding:14px 16px}
+.agree input{margin-top:3px}
+.ff{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+#msg{font-size:15px;color:var(--sub)}#msg.err{color:var(--red);font-weight:700}
+
+footer{position:relative;z-index:3;background:#fff;color:var(--sub);padding:48px 0 60px;font-size:14px;border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-end}
+footer img{height:28px;width:auto;margin-bottom:12px}
+footer p{margin:2px 0}
+
+/* 3D를 쓸 수 없을 때 */
+.nogl #gl{position:absolute;height:100vh}
+.nogl #story .ch{background:linear-gradient(#f3f5ff,#fff)}
+.nogl .nogl-img{display:block;max-height:60vh;width:auto;margin:20px auto 0}
+.nogl #hud{display:none}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.btn:hover,.pf article:hover{transform:none}}
+@media(max-width:1000px){
+ header nav a:not(.btn){display:none}
+ .cg,.ppl{grid-template-columns:minmax(0,1fr)}.cg form{order:-1}#f-msg{min-height:190px}
+ .pf{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .vals{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){
+ .ch{align-items:end;padding-bottom:90px}
+ .ch .pn,.ch .pn.r{justify-self:stretch;max-width:none;padding:24px 22px}
+}
+@media(max-width:600px){
+ header{padding:14px 16px}
+ .logo img{height:22px}
+ .ctas .btn{flex:1 1 100%}
+ .facts{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 12px}.facts b{font-size:20px}
+ .pf,.vals,.r2,.r3{grid-template-columns:minmax(0,1fr)}
+ .panel,.direct,form{padding:24px 18px;border-radius:22px}
+ #hud{left:16px;bottom:16px}#hud .bar{width:60px}
+ .tag{font-size:12px}.tag b{width:16px}
+}
+/* 휴대폰 전용: 글씨·여백·카드 크기를 한 단계 줄이고 겹치는 요소를 정리합니다 */
+@media(max-width:600px){
+ body{font-size:15px;line-height:1.65}
+ header,header.sc{padding:10px 16px;background:rgba(255,255,255,.96);box-shadow:0 1px 0 var(--line);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+ .logo img{height:20px}
+ header nav a.btn.s{min-height:34px;padding:0 14px;font-size:13px;box-shadow:none}
+ html{scroll-padding-top:64px}
+ #tags,#hud{display:none}
+ .btn{min-height:48px;padding:0 22px;font-size:15px}
+ .lab{font-size:12px;padding:4px 11px}
+ /* 첫 화면과 3D 장면 */
+ .ch{padding:72px 16px 32px}
+ .ch0{padding-bottom:40px}
+ .ch h1{font-size:30px;line-height:1.2;margin-top:12px}
+ .ch0 .sub{font-size:15px;margin-top:12px}
+ .ch0 .hint2{font-size:12px}
+ .ctas{margin-top:20px}
+ .ch .pn,.ch .pn.r{padding:20px 18px;border-radius:20px;background:rgba(255,255,255,.95)}
+ .ch h2{font-size:22px;line-height:1.3;margin:10px 0 8px}
+ .ch p{font-size:14px;line-height:1.6}
+ .facts{margin-top:16px;padding-top:14px}.facts b{font-size:17px}.facts span{font-size:11.5px}
+ .sv{margin-top:12px;gap:8px}.sv li{padding:10px 14px;border-radius:12px}.sv li b{font-size:15px}.sv li p{font-size:12.5px;line-height:1.5}
+ .ps{margin-top:14px;gap:10px}.ps li{gap:10px;font-size:14px;line-height:1.5}.ps li em{width:26px;height:26px;font-size:12px}.ps li span{font-size:12.5px}
+ /* 일반 섹션 */
+ .sec{padding:56px 0}
+ .w{padding:0 16px}
+ .hd{margin-bottom:24px}
+ .hd h2{font-size:24px;line-height:1.3;margin-top:10px}
+ .hd p{font-size:14px;margin-top:8px}
+ /* 포트폴리오: 2열 작은 카드, 분류 버튼은 한 줄 */
+ .fil{flex-wrap:nowrap;overflow-x:auto;gap:6px;margin:0 -16px 18px;padding:0 16px;scrollbar-width:none}.fil::-webkit-scrollbar{display:none}
+ .fil button{flex:none;min-height:36px;padding:0 14px;font-size:13px}
+ .pf{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .pf article{border-radius:16px}
+ .pf .th{aspect-ratio:4/3;padding:10px}
+ .pf .th span{font-size:11px;padding:3px 9px}
+ .pf .bd{padding:10px 12px 14px}
+ .pf .bd h3{font-size:14px;line-height:1.4}
+ .pf .bd p{font-size:12px;line-height:1.5}
+ .note{font-size:12.5px;margin-top:14px}
+ /* 회사소개 */
+ .ppl{gap:10px}
+ .person{padding:18px;border-radius:18px}
+ .person .role{font-size:12px}
+ .person h3{font-size:19px;margin:2px 0 4px}
+ .person p{font-size:13.5px;line-height:1.6}
+ .vals{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px;margin-top:28px}
+ .vals div{padding-top:10px;border-top-width:2px}
+ .vals b{font-size:14.5px;margin-bottom:2px}
+ .vals p{font-size:12.5px;line-height:1.55}
+ /* 가견적·문의 */
+ .cg{gap:14px}
+ form,#inq{padding:20px 16px;border-radius:20px;gap:12px}
+ legend{font-size:19px;margin-bottom:10px}
+ .step legend small{font-size:12px}
+ .fd label,.fl{font-size:13px}
+ input,select,textarea{min-height:46px;padding:8px 14px;font-size:16px;border-radius:12px}
+ .seg{gap:6px}.seg button{min-height:38px;padding:0 13px;font-size:14px}
+ .opt{margin:8px 14px 0 0;font-size:14px}
+ .hint{font-size:12.5px}
+ .agree{font-size:12.5px;padding:12px}
+ #msg{font-size:13.5px}
+ #mailbox{padding:18px 16px}#mailbox h3{font-size:16px}#mailbox p{font-size:13.5px}
+ .direct{padding:18px 16px;border-radius:18px}.direct h3{font-size:16px}.direct .v.m{font-size:15px}
+ footer{padding:36px 0 44px;font-size:12.5px}footer img{height:22px}
+}
+</style>
+</head>
+<body>
+<div id="loader" aria-hidden="true"><div><img src="logo.png" alt=""><p class="n" id="ln">000</p></div></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="tags" aria-hidden="true"></div>
+
+<header id="hdr">
+ <a class="logo" href="#top"><img src="logo.png" alt="finder"></a>
+ <nav aria-label="주요 메뉴">
+  <a href="#services">서비스</a><a href="#portfolio">포트폴리오</a><a href="#about">회사소개</a><a href="#contact">가견적·문의</a>
+  <a class="btn p s" href="#contact">가견적서 받기</a>
+ </nav>
+</header>
+<div id="hud" aria-hidden="true"><b id="hn">1 / 5</b><span class="bar"><u id="hb"></u></span><span id="ht">둘러보기</span></div>
+
+<main>
+<div id="story">
+ <section class="ch ch0" id="top">
+  <div class="row">
+   <div>
+    <span class="lab">호텔 행사 · 브랜드 팝업 · 행사 촬영</span>
+    <h1>행사 인력과 촬영을<br>한 팀으로 맡기세요</h1>
+    <p class="sub">호텔리어 출신 디렉터와 상업 포토그래퍼가 기획부터 현장 운영, 촬영 결과물까지 책임집니다.</p>
+    <div class="ctas"><a class="btn p" href="#contact">가견적·문의하기</a></div>
+   </div>
+   <p class="hint2">스크롤해서 둘러보기 ↓</p>
+  </div>
+ </section>
+
+ <section class="ch" id="manifesto">
+  <div class="pn r">
+   <span class="lab">finder 소개</span>
+   <h2>Hospitality Meets Visual Direction.</h2>
+   <p>사람, 공간, 장면. 브랜드 팝업 하나에 필요한 블록을 finder가 한 팀으로 쌓아 올립니다. 호텔 현장의 응대 기준과 상업 촬영의 시선으로요.</p>
+   <div class="facts">
+    <div><b>10년+</b><span>현장 경력</span></div>
+    <div><b>2,324+</b><span>모델·배우 DB</span></div>
+    <div><b>호텔·팝업</b><span>주력 분야</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="ch" id="services">
+  <div class="pn">
+   <span class="lab">서비스</span>
+   <h2>필요한 것만, 또는 한 번에</h2>
+   <ul class="sv">
+    <li><b>프로모터</b><p>브랜드 팝업과 프로모션 현장의 얼굴이 될 인력을 선발·교육해 배치합니다.</p></li>
+    <li><b>행사 스텝</b><p>호텔 연회와 VIP 행사의 리셉션, 안내, 동선 관리를 맡습니다.</p></li>
+    <li><b>행사 촬영</b><p>현장 스케치와 핵심 순간을 사진·영상으로 기록하고 보정해 납품합니다.</p></li>
+    <li><b>행사 공간 섭외</b><p>호텔 연회장, 라운지, 팝업 공간을 찾아 대관을 조율합니다.</p></li>
+   </ul>
+  </div>
+ </section>
+
+ <section class="ch" id="process">
+  <div class="pn r">
+   <span class="lab">진행 과정</span>
+   <h2>상담부터 납품까지 다섯 단계</h2>
+   <ol class="ps">
+    <li><em>1</em><div><b>상담</b> <span>행사 조건과 필요 인력을 정리합니다.</span></div></li>
+    <li><em>2</em><div><b>기획·섭외</b> <span>공간을 연결하고 인력 구성을 설계합니다.</span></div></li>
+    <li><em>3</em><div><b>사전 교육</b> <span>스텝 매뉴얼 교육과 동선 점검을 합니다.</span></div></li>
+    <li><em>4</em><div><b>현장 운영</b> <span>팀장이 현장을 직접 책임집니다.</span></div></li>
+    <li><em>5</em><div><b>납품·사후 관리</b> <span>결과물과 현장 리포트를 전달합니다.</span></div></li>
+   </ol>
+  </div>
+ </section>
+
+ <section class="ch" id="promoter">
+  <div class="pn">
+   <span class="lab">프로모터</span>
+   <h2>현장에 서는 사람이<br>브랜드의 얼굴입니다</h2>
+   <p>모델·배우 2,324명 이상의 DB에서 행사 성격에 맞는 프로모터를 고르고, 호텔 응대 기준으로 교육해 현장에 세웁니다.</p>
+   <img class="nogl-img" src="promoter.png" alt="PROMOTER 명찰을 단 검은 정장 차림의 finder 프로모터">
+   <div class="ctas"><a class="btn p" href="#contact" id="toPromoter">프로모터 가견적서 받기</a></div>
+  </div>
+ </section>
+</div>
+<div class="fade"></div>
+
+<section class="sec" id="portfolio">
+ <div class="w">
+  <div class="hd">
+   <span class="lab">포트폴리오</span>
+   <h2>진행한 행사 분야</h2>
+   <p>호텔 행사, 브랜드 팝업, 촬영 분야별로 정리했습니다. 자세한 사례는 상담 때 보여드립니다.</p>
+  </div>
+  <div class="fil" role="group" aria-label="분야 필터">
+   <button aria-pressed="true" data-f="all">전체</button><button aria-pressed="false" data-f="hotel">호텔 행사</button><button aria-pressed="false" data-f="popup">팝업스토어</button><button aria-pressed="false" data-f="shoot">촬영</button>
+  </div>
+  <div class="pf" id="pf"></div>
+  <p class="note">실제 행사 사진과 고객 사례는 공개 가능한 범위에서 상담 때 보여드립니다.</p>
+ </div>
+</section>
+
+<section class="sec alt" id="about">
+ <div class="w">
+  <div class="hd">
+   <span class="lab">회사소개</span>
+   <h2>호텔리어와 포토그래퍼가 함께 만든 에이전시입니다</h2>
+   <p>한 사람은 손님을 맞는 현장을, 한 사람은 사진과 영상에 남는 장면을 맡습니다. 그래서 인력과 촬영을 따로 알아보지 않으셔도 됩니다.</p>
+  </div>
+  <div class="ppl">
+   <div class="person"><div><p class="role">공동대표 · COO · 인력·운영</p><h3>한진혁</h3><p>호텔리어 과장 출신입니다. 행사에 맞는 인력을 고르고, 호텔 응대 기준으로 교육해 연회·팝업·VIP 현장을 총괄합니다.</p></div></div>
+   <div class="person"><div><p class="role">공동대표 · CCO · 촬영·공간</p><h3>강성훈</h3><p>상업 포토그래퍼이자 영상 디렉터입니다. 공간이 어떻게 보일지 연출하고, 행사를 홍보에 쓸 사진과 영상으로 남깁니다.</p></div></div>
+  </div>
+  <div class="vals">
+   <div><b>호텔 응대 기준</b><p>인사와 안내, 동선까지 호텔에서 쓰던 기준으로 준비합니다.</p></div>
+   <div><b>2,324명 이상의 인력</b><p>모델·배우 DB에서 행사 성격에 맞는 사람을 찾습니다.</p></div>
+   <div><b>연락은 한 곳으로</b><p>인력, 공간, 촬영을 finder 한 곳과 이야기하시면 됩니다.</p></div>
+   <div><b>필요한 만큼만</b><p>인원과 시간, 조건을 확인하고 필요한 것만 견적에 넣습니다.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec alt" id="contact">
+ <div class="w">
+  <div class="hd">
+   <span class="lab">가견적·문의</span>
+   <h2>조건을 남기면 가견적서를 이메일로 보내드립니다</h2>
+   <p>참고용 가견적서를 먼저 보내드리고, 영업일 기준 1일 이내에 담당자가 연락드립니다.</p>
+  </div>
+  <div class="cg">
+   <aside class="direct">
+    <h3>바로 연락하기</h3>
+    <div class="row"><div class="k">이메일</div><a class="v m" href="mailto:finder.agency.kr@gmail.com">finder.agency.kr@gmail.com</a></div>
+   </aside>
+   <form id="inq" novalidate>
+    <div class="prog" aria-hidden="true"><i></i><i></i><i></i></div>
+    <fieldset class="step">
+     <legend tabindex="-1"><small>1 / 3</small>서비스와 인원</legend>
+     <div role="group" aria-labelledby="seg-l"><span class="fl" id="seg-l">서비스 선택 <span class="req">*</span> <span style="font-weight:500;color:var(--sub)">여러 개를 고를 수 있습니다</span></span>
+      <div class="seg" id="seg" style="margin-bottom:0">
+       <button type="button" aria-pressed="false" data-s="프로모터">프로모터</button>
+       <button type="button" aria-pressed="false" data-s="행사 스텝">행사 스텝</button>
+       <button type="button" aria-pressed="false" data-s="MC">MC</button>
+       <button type="button" aria-pressed="false" data-s="행사 촬영">행사 촬영</button>
+       <button type="button" aria-pressed="false" data-s="행사 공간 섭외">공간 섭외</button>
+      </div>
+     </div>
+     <div id="staffIn" hidden>
+      <div class="r3" id="crew">
+       <div class="fd" data-p="프로모터"><label for="f-people">프로모터 인원 (명)</label><input id="f-people" type="number" min="1" max="50" inputmode="numeric" placeholder="예: 2"></div>
+       <div class="fd" data-p="행사 스텝"><label for="f-people2">스텝 인원 (명)</label><input id="f-people2" type="number" min="1" max="50" inputmode="numeric" placeholder="예: 3"></div>
+       <div class="fd"><label for="f-days">일수 (일)</label><input id="f-days" type="number" min="1" max="60" inputmode="numeric" placeholder="예: 3"></div>
+       <div class="fd"><label for="f-hours">하루 근무 시간</label><input id="f-hours" type="number" min="1" max="24" step="0.5" inputmode="decimal" placeholder="기본 9시간"></div>
+      </div>
+      <label class="opt"><input type="checkbox" id="f-lang"> 언어 가능 인력</label>
+      <label class="opt"><input type="checkbox" id="f-outdoor"> 야외 근무</label>
+      <p class="hint">인원과 일수를 적으면 예상 금액이 담긴 가견적서를 보내드립니다. 아직 정해지지 않았다면 비워 두셔도 됩니다.</p>
+     </div>
+     <p class="hint" id="otherIn" hidden>MC, 촬영, 공간 섭외는 조건에 따라 금액이 크게 달라져 상담 후 정확한 견적을 드립니다.</p>
+    </fieldset>
+    <fieldset class="step" hidden>
+     <legend tabindex="-1"><small>2 / 3</small>행사 정보</legend>
+     <p class="hint">정해진 것만 적으셔도 됩니다.</p>
+     <div class="r2">
+      <div class="fd"><label for="f-date">행사 날짜</label><div class="dt"><input id="f-date" type="date" max="2035-12-31"><span aria-hidden="true">날짜를 선택해 주세요</span></div></div>
+      <div class="fd"><label for="f-place">행사 장소</label><input id="f-place" placeholder="예: 성수동 팝업, 호텔 연회장"></div>
+     </div>
+     <div class="fd"><label for="f-msg">요청 내용</label><textarea id="f-msg" rows="7" maxlength="500" placeholder="[행사] 신제품 런칭, 손님 약 200명&#10;[역할] 케이터링 서버 4명, 어셔 2명&#10;[시간] 14시 집결, 15시~21시 행사&#10;[복장] 검정 정장&#10;[촬영] 현장 사진, SNS용 세로 영상 1편&#10;[기타] 전날 오후 리허설 1시간"></textarea></div>
+    </fieldset>
+    <fieldset class="step" hidden>
+     <legend tabindex="-1"><small>3 / 3</small>가견적서 받을 곳</legend>
+     <div class="r2">
+      <div class="fd"><label for="f-name">회사명 또는 이름 <span class="req">*</span></label><input id="f-name" autocomplete="organization"></div>
+      <div class="fd"><label for="f-phone">연락처 <span class="req">*</span></label><input id="f-phone" type="tel" autocomplete="tel" placeholder="010-0000-0000"></div>
+     </div>
+     <div class="fd"><label for="f-email">가견적서를 받을 이메일 <span class="req">*</span></label><input id="f-email" type="email" placeholder="이 주소로 가견적서를 보내드립니다" autocomplete="email"></div>
+    <label class="agree"><input type="checkbox" id="f-agree"><span>문의 응대를 위해 회사명·이름, 연락처, 이메일을 수집·이용하는 데 동의합니다. 응대가 끝나면 지체 없이 파기합니다. <span class="req">(필수)</span></span></label>
+    </fieldset>
+    <p id="msg" role="status" aria-live="polite"></p>
+    <div class="ff" id="nav"><button type="button" class="btn s" id="back" hidden>이전</button><button type="submit" class="btn p" id="send">다음</button></div>
+    <div id="mailbox" tabindex="-1" hidden>
+     <h3>새 창에서 접수가 진행됩니다</h3>
+     <p>새 창에 <b>신청이 접수되었습니다</b>가 보이면 끝입니다. 가견적서는 <b id="m-to"></b> 로 갑니다. 몇 분 안에 안 보이면 스팸함도 확인해 주세요.</p>
+     <div class="acts"><a class="btn p" id="go-apply" target="_blank" rel="noopener noreferrer">새 창이 안 열렸다면 누르기</a><button type="button" class="lk" id="re">내용 고치기</button></div>
+     <details id="m-mail"><summary>메일로 직접 보내기</summary>
+     <p id="m-lead"></p>
+     <div class="acts" id="m-main"></div>
+     <div id="nv-help" hidden>
+      <ol><li>버튼을 누르면 문의 내용이 복사되고 네이버 메일이 열립니다.</li><li><b>메일쓰기</b>를 누르고 받는 사람에 <b>finder.agency.kr@gmail.com</b>을 넣습니다. <button type="button" class="lk" id="m-addr">주소 복사</button></li><li>본문에 붙여 넣고 <b>보내기</b>를 누릅니다.</li></ol>
+      <p id="nv-msg" role="status"></p>
+     </div>
+     <details id="m-more"><summary>다른 메일로 보내기</summary><div class="acts" id="m-other"><a class="btn s" id="m-nv" href="https://mail.naver.com/" target="_blank" rel="noopener noreferrer">네이버 메일 열기</a><a class="btn s" id="m-gm" target="_blank" rel="noopener noreferrer">지메일 열기</a><a class="btn s" id="m-app">메일 앱 열기</a></div></details>
+     <details id="m-body"><summary>보낼 내용 보기</summary><textarea id="m-text" aria-label="보낼 내용" readonly></textarea><button type="button" class="lk" id="m-copy">내용 복사</button></details></details>
+    </div>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="w">
+  <div><img src="logo.png" alt="finder"><p>Hospitality Meets Visual Direction.</p></div>
+  <div><p>서울특별시 영등포구 당산로10길 15</p><p>finder.agency.kr@gmail.com · finderagency.co.kr</p><p>© finder. All rights reserved.</p></div>
+ </div>
+</footer>
+
+<script>
+/* ---------- 페이지 기능: 가견적서, 포트폴리오, 가견적·문의 ---------- */
+{
+const $=id=>document.getElementById(id);
+const btns=[...document.querySelectorAll('#seg button')];
+const picked=()=>btns.filter(b=>b.getAttribute('aria-pressed')==='true').map(b=>b.dataset.s);
+const crew=()=>picked().filter(s=>s==='프로모터'||s==='행사 스텝');
+const isStaff=()=>crew().length>0;
+function sync(){
+ const n=picked().length,c=crew();
+ $('staffIn').hidden=!c.length;$('otherIn').hidden=n===c.length;
+ document.querySelectorAll('#crew [data-p]').forEach(d=>d.hidden=!c.includes(d.dataset.p));
+ $('crew').style.gridTemplateColumns=c.length>1&&innerWidth>700?'repeat(2,minmax(0,1fr))':'';
+}
+btns.forEach(b=>b.addEventListener('click',()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');sync()}));
+addEventListener('resize',()=>{$('crew').style.gridTemplateColumns=crew().length>1&&innerWidth>700?'repeat(2,minmax(0,1fr))':''});
+$('toPromoter').addEventListener('click',()=>{btns[0].setAttribute('aria-pressed','true');sync();go(1,false)});
+sync();
+/* 하나만 고르면 "3명", 둘을 고르면 "프로모터 2명, 행사 스텝 3명" */
+const people=()=>{const c=crew(),v=c.map(s=>[s,$(s==='프로모터'?'f-people':'f-people2').value.trim()]).filter(x=>x[1]);return v.map(x=>(c.length>1?x[0]+' ':'')+x[1]+'명').join(', ')};
+
+const pfs=[['hotel','호텔 행사','호텔 연회 행사 운영','연회 규모에 맞춘 인력 배치와 현장 진행'],['hotel','호텔 행사','VIP 프로모션 응대','응대 기준을 맞춘 전문 스텝 운영'],['popup','팝업스토어','브랜드 팝업 현장 운영','프로모터 배치와 오픈 현장 운영'],['popup','팝업스토어','팝업 공간 기록','공간 연출 확인과 홍보용 콘텐츠 촬영'],['shoot','촬영','행사 스케치 촬영','고화질 사진과 SNS용 클립 납품'],['shoot','촬영','브랜드 행사 영상','톤 보정과 편집 후 홍보용 영상 납품']];
+$('pf').innerHTML=pfs.map((p,i)=>`<article data-c="${p[0]}" class="${p[0]}"><div class="th"><span>${p[1]}</span></div><div class="bd"><h3>${p[2]}</h3><p>${p[3]}</p></div></article>`).join('');
+document.querySelectorAll('.fil button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.fil button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ document.querySelectorAll('#pf article').forEach(a=>a.hidden=!(b.dataset.f==='all'||a.dataset.c===b.dataset.f));
+}));
+
+/* 문의 남기기: 입력한 내용을 이메일로 이어 줍니다. 페이지가 직접 보내지는 않으므로 '접수 완료'라고 쓰지 않습니다 */
+const MAIL='finder.agency.kr@gmail.com';
+/* 행사 날짜: 달력에서 고르고, 보낼 때는 "2027년 3월 12일 (금)"으로 적습니다 */
+const dateText=()=>{const v=$('f-date').value;if(!v)return'';const[y,m,d]=v.split('-').map(Number);return`${y}년 ${m}월 ${d}일 (${'일월화수목금토'[new Date(y,m-1,d).getDay()]})`};
+{const f=$('f-date'),t=new Date(),p=n=>String(n).padStart(2,'0'),s=()=>f.parentNode.classList.toggle('no',!f.value);f.min=`${t.getFullYear()}-${p(t.getMonth()+1)}-${p(t.getDate())}`;f.addEventListener('input',s);f.addEventListener('change',s);addEventListener('pageshow',s);s()}
+/* 가견적 신청: 구글 설문지로 접수합니다(구글 계정이 여러 개 로그인된 브라우저에서도 열림). 설문지 응답이 들어오면 finder 계정의 프로그램이 DB에 저장하고 가견적서를 보냅니다 */
+const APPLY='https://docs.google.com/forms/d/e/1FAIpQLSdFgx8ZBp-Cb0KKrgnKuCxS7Fc2KYySbMKx34lMlRXF4M6Jsw/formResponse?entry.1082942675=';
+const applyUrl=()=>{
+ const v=i=>$(i).value.trim();
+ return APPLY+encodeURIComponent(JSON.stringify({services:picked(),p1:v('f-people'),p2:v('f-people2'),days:v('f-days'),hours:v('f-hours'),lang:$('f-lang').checked,outdoor:$('f-outdoor').checked,date:dateText(),place:v('f-place'),name:v('f-name'),phone:v('f-phone'),email:v('f-email'),note:v('f-msg'),agree:$('f-agree').checked}))+'&submit=Submit';
+};
+function mailText(){
+ const unit={'f-days':'일','f-hours':'시간'};
+ const line=([id,k])=>{const v=id==='f-date'?dateText():$(id).value.trim();return v&&`${k}: ${v}${unit[id]||''}`};
+ return['[finder 홈페이지 문의]','문의 분야: '+picked().join(', '),people()&&'인원: '+people(),...[['f-date','행사 날짜'],['f-place','행사 장소'],...(isStaff()?[['f-days','일수'],['f-hours','하루 근무 시간']]:[]),['f-name','회사명·이름'],['f-phone','연락처'],['f-email','이메일']].map(line),(o=>o&&'추가 조건: '+o)([isStaff()&&$('f-lang').checked&&'언어 가능 인력',isStaff()&&$('f-outdoor').checked&&'야외 근무'].filter(Boolean).join(', ')),line(['f-msg','요청 내용'])].filter(Boolean).join('\n');
+}
+/* 양식은 세 화면으로 나눠 이전·다음으로 넘깁니다. 4는 새 창을 연 뒤의 안내 화면입니다 */
+const steps=[...document.querySelectorAll('#inq .step')],bars=[...document.querySelectorAll('.prog i')];let step=1;
+function go(n,move=true){
+ step=n;steps.forEach((s,i)=>s.hidden=i!==n-1);bars.forEach((b,i)=>b.classList.toggle('on',i<n));
+ $('nav').hidden=n===4;$('mailbox').hidden=n!==4;$('back').hidden=n===1;$('send').textContent=n<3?'다음':isStaff()?'가견적서 받기':'문의 남기기';
+ $('msg').className='';$('msg').textContent='';
+ if(!move)return;
+ (n===4?$('mailbox'):steps[n-1].querySelector('legend')).focus({preventScroll:true});
+ const t=$('inq').getBoundingClientRect().top;if(t<80||t>innerHeight*.6)$('inq').scrollIntoView({block:'start'});
+}
+$('back').addEventListener('click',()=>go(step-1));$('re').addEventListener('click',()=>go(1));
+$('inq').addEventListener('input',()=>{$('msg').className='';$('msg').textContent=''});go(1,false);
+async function copyText(t){
+ const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;top:0;left:-9999px';document.body.append(a);a.select();
+ let ok=false;try{ok=document.execCommand('copy')}catch(e){}
+ a.remove();
+ if(!ok)try{await navigator.clipboard.writeText(t);ok=true}catch(e){}
+ return ok;
+}
+const copyBody=async()=>{
+ const ok=await copyText($('m-text').value);
+ $('nv-msg').textContent=ok?'문의 내용을 복사했습니다. 메일 본문에 붙여 넣어 주세요.':'복사가 막혀 있습니다. 아래 내용을 직접 선택해 복사해 주세요.';
+ if(!ok)$('m-body').open=true;
+};
+$('m-nv').addEventListener('click',()=>{$('nv-help').hidden=false;copyBody()});
+$('m-copy').addEventListener('click',()=>{$('nv-help').hidden=false;copyBody()});
+$('m-addr').addEventListener('click',async()=>{$('nv-msg').textContent=await copyText(MAIL)?'메일 주소를 복사했습니다.':'복사가 막혀 있습니다. 주소를 직접 적어 주세요.'});
+/* 적은 이메일에 맞는 버튼 하나만 크게 보여 주고, 나머지는 접어 둡니다 */
+function pickMail(addr){
+ const main=/@naver\.com$/i.test(addr)?'m-nv':/@gmail\.com$/i.test(addr)?'m-gm':'m-app';
+ ['m-nv','m-gm','m-app'].forEach(id=>{const on=id===main;$(id).className='btn '+(on?'p':'g s');$(on?'m-main':'m-other').append($(id))});
+ $('m-lead').textContent=main==='m-nv'?'네이버 메일로 보내시면 그 주소로 가견적서나 접수 안내를 답장해 드립니다.':'받는 사람과 내용은 채워져 있습니다. 보내기만 누르시면 그 주소로 가견적서나 접수 안내를 답장해 드립니다.';
+ $('nv-help').hidden=main!=='m-nv';$('nv-msg').textContent='';$('m-more').open=main==='m-app';$('m-body').open=false;
+}
+$('inq').addEventListener('submit',e=>{
+ e.preventDefault();
+ const m=$('msg'),miss=[];
+ if(step===1){
+ if(!picked().length)miss.push('서비스 선택');
+ if(isStaff()&&[...crew().map(s=>s==='프로모터'?'f-people':'f-people2'),'f-days','f-hours'].some(i=>!$(i).checkValidity()))miss.push('인원(1~50명)·일수(1~60일)·근무 시간(24시간 이내)');
+ }else if(step===2){
+ if(!$('f-date').checkValidity())miss.push('행사 날짜(오늘 이후)');
+ }else{
+ if(!$('f-name').value.trim())miss.push('회사명 또는 이름');
+ if(!/^0\d{8,10}$/.test($('f-phone').value.trim().replace(/^\+82\s*0?/,'0').replace(/\D/g,'')))miss.push('연락처');
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($('f-email').value.trim()))miss.push('이메일 주소');
+ if(!$('f-agree').checked)miss.push('개인정보 수집·이용 동의');
+ }
+ if(miss.length){m.className='err';m.textContent='다음 항목을 확인해 주세요: '+miss.join(', ');return}
+ if(step<3)return go(step+1);
+ m.className='';m.textContent='';pickMail($('f-email').value.trim());
+ const t=mailText(),sub=encodeURIComponent(`[finder 문의] ${picked().join(', ')} / ${$('f-name').value.trim()}`),body=encodeURIComponent(t.replace(/\r?\n/g,'\r\n'));
+ $('m-text').value=t;
+ $('m-app').href=`mailto:${MAIL}?subject=${sub}&body=${body}`;
+ $('m-gm').href=`https://mail.google.com/mail/?view=cm&fs=1&to=${MAIL}&su=${sub}&body=${body}`;
+ $('m-to').textContent=$('f-email').value.trim();$('m-mail').open=false;$('go-apply').href=applyUrl();
+ $('go-apply').click();go(4);
+});
+
+addEventListener('scroll',()=>$('hdr').classList.toggle('sc',scrollY>innerHeight*4.2),{passive:true});
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* ---------- 3D 스크롤 무대: 선 → 팝업스토어 조립 → 서비스 → 진행 과정 → 프로모터 결정 ---------- */
+{
+const loader=document.getElementById('loader'),ln=document.getElementById('ln');
+let shown=0,target=30;const tick=()=>{shown+=(target-shown)*.12;ln.textContent=String(Math.round(shown)).padStart(3,'0');if(shown<99.5)requestAnimationFrame(tick);else{ln.textContent='100';setTimeout(()=>loader.classList.add('done'),250)}};tick();
+const finish=()=>{target=100};setTimeout(finish,3500);
+
+let ok=!!window.THREE;
+let renderer;
+if(ok){try{renderer=new THREE.WebGLRenderer({canvas:document.getElementById('gl'),antialias:true,alpha:true})}catch(e){ok=false}}
+if(!ok){document.documentElement.classList.add('nogl');finish()}
+else{
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),rand=(a,b)=>a+Math.random()*(b-a),sm=t=>t*t*(3-2*t);
+renderer.setPixelRatio(Math.min(devicePixelRatio,1.75));
+renderer.outputEncoding=THREE.sRGBEncoding;
+const scene=new THREE.Scene();
+scene.fog=new THREE.Fog(0xf4f5fb,18,52);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+const cam=new THREE.PerspectiveCamera(42,1,.1,200);
+
+scene.add(new THREE.HemisphereLight(0xffffff,0xd9ddeb,.95));
+const sun=new THREE.DirectionalLight(0xfff6e8,.8);sun.position.set(6,12,8);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);Object.assign(sun.shadow.camera,{left:-7,right:7,top:7,bottom:-7,near:1,far:30});scene.add(sun);
+const inBlue=new THREE.PointLight(0x3a4fff,0,9);inBlue.position.set(0,1.3,0);scene.add(inBlue);
+const inWhite=new THREE.PointLight(0xffffff,0,7);inWhite.position.set(0,2.4,.8);scene.add(inWhite);
+
+/* 바닥 */
+const ground=new THREE.Mesh(new THREE.PlaneGeometry(120,120),new THREE.MeshStandardMaterial({color:0xf1f2f7,roughness:1}));ground.receiveShadow=true;
+ground.rotation.x=-Math.PI/2;scene.add(ground);
+const grid=new THREE.GridHelper(120,120,0x1f35ff,0x1f35ff);grid.material.transparent=true;grid.material.opacity=.07;grid.position.y=.002;scene.add(grid);
+
+/* 처음의 선 네트워크 */
+const NP=150,pts=[];for(let i=0;i<NP;i++)pts.push(new THREE.Vector3(rand(-12,12),rand(.5,10),rand(-10,10)));
+const seg=[];pts.forEach((a,i)=>{let c=0;for(let j=i+1;j<NP&&c<3;j++)if(a.distanceTo(pts[j])<3)seg.push(a,pts[j]),c++});
+const netMat=new THREE.LineBasicMaterial({color:0x1f35ff,transparent:true,opacity:.35});
+const net=new THREE.Group();
+net.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(seg),netMat));
+const dotMat=new THREE.PointsMaterial({color:0x1f35ff,size:.11,transparent:true,opacity:.9});
+net.add(new THREE.Points(new THREE.BufferGeometry().setFromPoints(pts),dotMat));
+scene.add(net);
+
+/* 팝업스토어 블록 */
+const store=new THREE.Group();scene.add(store);
+const blockMat=new THREE.MeshStandardMaterial({color:0xffffff,roughness:.7});const blueMat=new THREE.MeshStandardMaterial({color:0x1f35ff,roughness:.55});const roofMat=new THREE.MeshStandardMaterial({color:0xe6e8f2,roughness:.8});
+const edgeMat=new THREE.LineBasicMaterial({color:0x1f35ff,transparent:true,opacity:.18});
+const gc={},ec={},blocks=[],ID=new THREE.Quaternion();
+const box=(w,h,d)=>{const k=w+'_'+h+'_'+d;return gc[k]||(gc[k]=new THREE.BoxGeometry(w*.95,h*.92,d*.95))};
+const edges=(w,h,d)=>{const k=w+'_'+h+'_'+d;return ec[k]||(ec[k]=new THREE.EdgesGeometry(box(w,h,d)))};
+function add(x,y,z,w,h,d,mat){
+ const m=new THREE.Mesh(box(w,h,d),mat||blockMat);m.castShadow=m.receiveShadow=true;m.add(new THREE.LineSegments(edges(w,h,d),edgeMat));
+ const t=new THREE.Vector3(x,y,z),dir=new THREE.Vector3(rand(-1,1),rand(.1,1),rand(-1,1)).normalize();
+ const b={m,t,s:t.clone().add(dir.multiplyScalar(rand(9,18))),q:new THREE.Quaternion().setFromEuler(new THREE.Euler(rand(-3,3),rand(-3,3),rand(-3,3))),d:clamp(y/4,0,1)*.55+Math.random()*.45};
+ blocks.push(b);store.add(m);return m;
+}
+const rowX=(z,y,odd)=>{if(odd){add(-2.75,y,z,.5,.5,.5);for(let x=-2;x<=2;x++)add(x,y,z,1,.5,.5);add(2.75,y,z,.5,.5,.5)}else for(let x=-2.5;x<=2.5;x++)add(x,y,z,1,.5,.5)};
+for(let j=0;j<6;j++){
+ const y=.25+j*.5,odd=j%2;
+ rowX(-1.75,y,odd);
+ [-2.75,2.75].forEach(x=>{if(odd){add(x,y,-1.25,.5,.5,.5);add(x,y,-.5,.5,.5,1);add(x,y,.5,.5,.5,1);add(x,y,1.25,.5,.5,.5)}else[-1,0,1].forEach(z=>add(x,y,z,.5,.5,1))});
+ if(j<4){add(-2.5,y,1.75,1,.5,.5);add(2.5,y,1.75,1,.5,.5)}else{const n=blocks.length;rowX(1.75,y,odd);for(let q=n;q<blocks.length;q++)blocks[q].m.material=blueMat}
+}
+for(let x=-2.5;x<=2.5;x++)for(let z=-1.5;z<=1.5;z++)add(x,3.1,z,1,.2,1,roofMat);
+/* 간판: finder 로고 */
+const sc=document.createElement('canvas');sc.width=1024;sc.height=200;const sx=sc.getContext('2d');sx.fillStyle='#ffffff';sx.fillRect(0,0,1024,200);
+const signTex=new THREE.CanvasTexture(sc);signTex.encoding=THREE.sRGBEncoding;
+const logo=new Image();logo.onload=()=>{const h=120,w=logo.width*h/logo.height;sx.drawImage(logo,(1024-w)/2,40,w,h);signTex.needsUpdate=true};logo.src='logo.png';
+const signFace=new THREE.MeshBasicMaterial({map:signTex});
+add(0,3.7,1.8,4.2,.8,.25,[blueMat,blueMat,blueMat,blueMat,signFace,blueMat]);
+/* 내부 진열대 */
+[-1.4,0,1.4].forEach((x,i)=>{add(x,.35,-.6,.8,.7,.8);const o=new THREE.Mesh(i===1?new THREE.TorusKnotGeometry(.2,.07,80,12):new THREE.IcosahedronGeometry(.25,0),new THREE.MeshStandardMaterial({color:0x1f35ff,emissive:0x1f35ff,emissiveIntensity:.25,roughness:.3,metalness:.2}));o.position.set(x,1,-.6);o.userData.spin=true;store.add(o);o.visible=false;blocks.push({obj:o})});
+const glow=new THREE.Mesh(new THREE.PlaneGeometry(5,3.2),new THREE.MeshBasicMaterial({color:0x3a4fff,transparent:true,opacity:0,depthWrite:false}));
+glow.rotation.x=-Math.PI/2;glow.position.set(0,.02,0);store.add(glow);
+const glass=new THREE.Mesh(new THREE.PlaneGeometry(4,2),new THREE.MeshBasicMaterial({color:0xbfd0ff,transparent:true,opacity:0,depthWrite:false}));glass.position.set(0,1,1.76);store.add(glass);
+
+/* 프로모터 결정 */
+const C=new THREE.Vector3(0,3.2,-18);
+const crystal=new THREE.Group();crystal.position.copy(C);scene.add(crystal);
+const ig=new THREE.IcosahedronGeometry(1,1),pa=ig.attributes.position,hsh=(x,y,z)=>{const s=Math.sin(x*12.9898+y*78.233+z*37.719)*43758.5453;return s-Math.floor(s)};
+for(let i=0;i<pa.count;i++){const x=+pa.getX(i).toFixed(3),y=+pa.getY(i).toFixed(3),z=+pa.getZ(i).toFixed(3),k=.82+hsh(x,y,z)*.36;pa.setXYZ(i,x*k,y*k,z*k)}
+ig.computeVertexNormals();
+const shell=new THREE.Mesh(ig,new THREE.MeshStandardMaterial({color:0xcdd6ff,transparent:true,opacity:.32,roughness:.1,metalness:.1,side:THREE.DoubleSide,depthWrite:false,flatShading:true}));
+const shellE=new THREE.LineSegments(new THREE.EdgesGeometry(ig),new THREE.LineBasicMaterial({color:0x1f35ff,transparent:true,opacity:.3}));
+const sh=new THREE.Group();sh.add(shell,shellE);sh.scale.set(2.3,3.5,1.7);crystal.add(sh);
+const gc2=document.createElement('canvas');gc2.width=gc2.height=256;const gx=gc2.getContext('2d'),gr=gx.createRadialGradient(128,128,0,128,128,128);gr.addColorStop(0,'rgba(58,79,255,.35)');gr.addColorStop(1,'rgba(58,79,255,0)');gx.fillStyle=gr;gx.fillRect(0,0,256,256);
+const halo=new THREE.Mesh(new THREE.PlaneGeometry(7,9),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(gc2),transparent:true,depthWrite:false}));halo.position.z=-1.2;crystal.add(halo);
+const pMat=new THREE.MeshBasicMaterial({transparent:true,opacity:0});
+const person=new THREE.Mesh(new THREE.PlaneGeometry(2.6,3.9),pMat);crystal.add(person);
+new THREE.TextureLoader().load('promoter.png',t=>{t.encoding=THREE.sRGBEncoding;pMat.map=t;pMat.needsUpdate=true;finish()},undefined,finish);
+const shards=new THREE.Group();crystal.add(shards);
+for(let i=0;i<14;i++){const s=new THREE.Mesh(new THREE.TetrahedronGeometry(rand(.08,.22)),shell.material);const a=rand(0,6.28),r=rand(3,4.6);s.position.set(Math.cos(a)*r,rand(-3,3),Math.sin(a)*r*.5);shards.add(s)}
+
+/* HUD 꼬리표 */
+const tagBox=document.getElementById('tags');
+const tags=[
+ [[2.5,2.75,1.8],'현장 경력 10년+',.75,1.45],[[-2.75,1.75,.5],'모델·배우 DB 2,324+',.75,1.45],[[2,3.2,-1.5],'호텔 · 팝업',.75,1.45],
+ [[0,.9,1.8],'프로모터',1.6,2.45,1],[[2.8,1.5,-.4],'행사 스텝',1.6,2.45,1],[[-2.2,3.3,-1.2],'행사 촬영',1.6,2.45,1],[[0,4.15,1.85],'행사 공간 섭외',1.6,2.45,1],
+ [[-1.4,1.3,-.6],'상담 · 기획',2.6,3.4],[[0,1.4,-.6],'사전 교육',2.6,3.4],[[1.4,1.3,-.6],'현장 운영 · 납품',2.6,3.4],
+ [[1.6,3.4,-18],'finder 프로모터',3.7,4.6,1],[[-1.9,1.4,-18],'호텔 응대 기준 교육',3.7,4.6],[[1.7,.4,-18],'→ 가견적서 받기',3.7,4.6]
+].map(([p,t,a,b,big])=>{const el=document.createElement('div');el.className='tag'+(big?' big':'');el.innerHTML='<i></i><b></b><span></span>';el.querySelector('span').textContent=t;tagBox.appendChild(el);return{el,v:new THREE.Vector3(...p),a,b}});
+
+/* 카메라 경로: 각 장(0~4)의 위치와 시선 */
+const K=[[[0,11,26],[0,2.5,0]],[[9,4.8,11],[0,1.6,0]],[[-9.5,4.2,6.5],[0,1.7,0]],[[0,1.9,6.8],[0,1.4,-1]],[[0,3.4,-9.6],[0,3.2,-18]],[[0,3.3,-11.5],[0,3.2,-18]]];
+const V=K.map(k=>k.map(a=>new THREE.Vector3(...a)));
+const story=document.getElementById('story'),hn=document.getElementById('hn'),hb=document.getElementById('hb'),ht=document.getElementById('ht'),hud=document.getElementById('hud');
+const names=['둘러보기','소개','서비스','진행 과정','프로모터'];
+const P=new THREE.Vector3(),T=new THREE.Vector3(),tmp=new THREE.Vector3();
+let W=1,H=1,p=0,ps=0;
+function size(){W=innerWidth;H=innerHeight;renderer.setSize(W,H,false);cam.aspect=W/H;cam.fov=W/H<.8?52:42;cam.updateProjectionMatrix()}
+addEventListener('resize',size);size();
+function readScroll(){const r=story.getBoundingClientRect(),tot=story.offsetHeight-innerHeight;p=clamp(-r.top/tot,0,1)*4+clamp((-r.top-tot)/innerHeight,0,1)}
+addEventListener('scroll',readScroll,{passive:true});readScroll();ps=p;
+
+function frame(time){
+ requestAnimationFrame(frame);
+ const t=time*.001;
+ ps+=(p-ps)*(still?1:.08);
+ const live=ps<5.2;
+ hud.classList.toggle('off',!live||p>4.4);
+ if(!live)return;
+ /* 카메라 */
+ const i=Math.min(4,Math.floor(ps)),f=sm(ps-i);
+ P.lerpVectors(V[i][0],V[i+1][0],f);T.lerpVectors(V[i][1],V[i+1][1],f);
+ if(i===3)P.y+=Math.sin(Math.PI*f)*6;
+ if(cam.aspect<.8){tmp.subVectors(P,T).multiplyScalar(1.35);P.copy(T).add(tmp)}
+ if(!still){P.x+=Math.sin(t*.3)*.25;P.y+=Math.sin(t*.4)*.12}
+ cam.position.copy(P);cam.lookAt(T);
+ /* 네트워크 → 스토어 */
+ const fadeNet=1-clamp((ps-.15)/.7,0,1);netMat.opacity=.6*fadeNet;dotMat.opacity=.9*fadeNet;net.visible=fadeNet>0;
+ if(!still)net.rotation.y=t*.03;
+ const a=still?1:clamp((ps-.1)/1.1,0,1);
+ blocks.forEach(b=>{
+  if(b.obj){b.obj.visible=a>.85;if(!still)b.obj.rotation.y=t*.8;return}
+  const k=clamp((a-b.d*.6)/.4,0,1),e=1-(1-k)**3;
+  b.m.position.lerpVectors(b.s,b.t,e);b.m.quaternion.copy(b.q).slerp(ID,e);
+ });
+ const lit=clamp((a-.8)/.2,0,1);inBlue.intensity=4*lit;inWhite.intensity=1.6*lit;glow.material.opacity=.12*lit;glass.material.opacity=.18*lit;
+ /* 결정 */
+ const cr=clamp(ps-3.2,0,1);pMat.opacity=pMat.map?cr:0;
+ if(!still){sh.rotation.y=t*.15;shards.rotation.y=-t*.1;person.position.y=Math.sin(t*.8)*.06}
+ halo.material.opacity=.55*cr;
+ /* 꼬리표 */
+ tags.forEach(g=>{
+  const on=ps>=g.a&&ps<=g.b;
+  if(on){tmp.copy(g.v).project(cam);if(tmp.z>1){g.el.classList.remove('on');return}g.el.style.transform=`translate(${(tmp.x*.5+.5)*W-4}px,${(-tmp.y*.5+.5)*H-4}px)`}
+  g.el.classList.toggle('on',on);
+ });
+ /* 진행 표시 */
+ const ch=Math.min(4,Math.round(ps));hn.textContent=(ch+1)+' / 5';hb.style.transform=`scaleX(${clamp(ps/4,0,1)})`;ht.textContent=names[ch];
+ renderer.render(scene,cam);
+}
+requestAnimationFrame(frame);
+}
+}
+</script>
+</body>
+</html>

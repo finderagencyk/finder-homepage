@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://finderagency.co.kr/sitemap.xml
